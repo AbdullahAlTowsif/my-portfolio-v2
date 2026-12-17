@@ -7,7 +7,7 @@ import {
   SiCplusplus, SiPython, SiDaisyui, SiRedux, SiMongoose, SiShadcnui,
   SiPostgresql, SiPrisma, SiRedis, SiSocketdotio, SiGo, SiJest, SiVitest,
   SiSelenium, SiPostman, SiSentry, SiStripe, SiVercel, SiJsonwebtokens,
-  SiTestinglibrary, SiPassport, SiGit, SiReactquery,
+  SiTestinglibrary, SiPassport, SiGit, SiReactquery, SiDjango, SiLeetcode,
 } from 'react-icons/si';
 import { RiNextjsFill } from 'react-icons/ri';
 
@@ -15,22 +15,25 @@ export const personalInfo = {
   name: 'Abdullah Al Towsif',
   title: 'Backend & Full Stack Developer',
   email: 'abdullah.al.towsif2002@gmail.com',
+  location: 'Dhaka, Bangladesh',
   linkedin: 'https://www.linkedin.com/in/abdullah-al-towsif-1528ba345/',
   github: 'https://github.com/AbdullahAlTowsif',
+  leetcode: '', // add your LeetCode profile URL; the icon appears once it's filled
+  photo: '/profile.png',
   // Put your latest resume PDF in /public with exactly this file name
   resumeLink: '/Abdullah Al Towsif_Resume.pdf',
-  bio: 'Computer Science student and aspiring Backend Engineer with hands-on experience building full-stack applications using Node.js, Express, TypeScript, React.js and Next.js. A self-motivated lifelong learner passionate about secure APIs, real-time systems, and AI-powered features. I dig deep into systems and concepts, not just surface-level code.',
+  bio: 'Computer Science graduate and aspiring Backend Engineer with hands-on experience building full-stack applications using Node.js, Express, TypeScript and Next.js. A self-motivated lifelong learner passionate about secure APIs, real-time systems, and AI-powered features. I dig deep into systems and concepts, not just surface-level code.',
   shortBio: 'I build secure APIs and the apps around them.',
 };
 
 export const education = [
   {
-    institution: 'National Institute of Textile Engineering and Research',
-    affiliation: 'University of Dhaka',
+    institution: 'National Institute of Textile Engineering and Research (NITER)',
+    affiliation: 'Affiliated with University of Dhaka',
     location: 'Savar, Dhaka',
     degree: 'Bachelor of Science in Computer Science and Engineering',
-    duration: 'Feb 2022 – 2026',
-    score: 'CGPA: 3.33/4 (Expected)',
+    duration: '2022 – 2026',
+    score: 'CGPA: 3.31/4',
     isUniversity: true,
   },
   {
@@ -68,35 +71,34 @@ export const projects = [
     ],
     tech: [
       'TypeScript', 'Next.js 16', 'Express.js', 'MongoDB (Mongoose)', 'Redis',
-      'Google Gemini API', 'Stripe', 'SSLCommerz', 'Cloudinary', 'Sentry', 'JWT',
+      'LLM (Gemini)', 'Stripe', 'SSLCommerz', 'Cloudinary', 'Sentry', 'JWT',
       'Tailwind CSS & shadcn/ui', 'React Hook Form', 'Zod', 'Recharts', 'next-intl',
     ],
     links: {
-      // Your resume links "Client" and "Server" both to this repo — add the server repo URL if it is separate
       client: 'https://github.com/AbdullahAlTowsif/careerforge',
-      server: '',
+      server: '', // add the server repo URL
       live: 'https://careerforge-khaki.vercel.app/',
     },
   },
   {
-    id: 'events',
-    title: 'Events',
+    id: 'planora',
+    title: 'Planora',
     subtitle: 'Online Events & Activities Management System',
     category: 'Full Stack · AI',
-    date: 'December 2025',
+    date: '',
     icon: <RiNextjsFill size={24} className="text-accent-1" />,
     summary:
       'A role-based event platform covering event creation, participation and payments, with host applications reviewed by admins and AI-powered event recommendations.',
     overview:
-      'Events lets users discover and join activities, hosts create and manage them, and admins moderate who can host. Everything from sign-up to payment tracking runs on PostgreSQL through Prisma.',
+      'Planora lets users discover and join activities, hosts create and manage them, and admins moderate who can host. Participation and payment tracking run on PostgreSQL through Prisma.',
     highlights: [
-      'Role-based access with authentication, host applications, and admin moderation.',
+      'Role-based platform with authentication, host applications, and admin moderation.',
       'End-to-end event creation, participation, and payment tracking on PostgreSQL (Prisma).',
-      'Secure host onboarding with a transactional approval workflow.',
+      'Secure host onboarding approval workflow.',
       'AI-powered event recommendations based on user interests, location and participation.',
     ],
     tech: [
-      'TypeScript', 'Next.js (v16)', 'Express.js', 'PostgreSQL', 'Prisma', 'JWT',
+      'TypeScript', 'Next.js 16', 'Express.js', 'PostgreSQL', 'Prisma', 'JWT',
       'Stripe', 'Tailwind CSS & Shadcn', 'React Hook Form', 'Recharts', 'Zod',
     ],
     links: {
@@ -110,7 +112,7 @@ export const projects = [
     title: 'Ride Booking',
     subtitle: 'Online Ride Booking System',
     category: 'Full Stack',
-    date: 'September 2025',
+    date: '',
     icon: <FaReact size={24} className="text-accent-1" />,
     summary:
       'A ride platform where riders request trips and drivers accept and complete them, with secure token auth, online payments and emergency safety contacts.',
@@ -135,7 +137,7 @@ export const projects = [
   },
 ];
 
-// Skills are grouped exactly like the resume. type: 'chips' renders plain pills (no icon).
+// Skills are grouped like the resume. type: 'chips' renders plain pills (no icon).
 export const skills = [
   {
     title: 'Languages',
@@ -143,7 +145,6 @@ export const skills = [
       { name: 'JavaScript', icon: <SiJavascript /> },
       { name: 'TypeScript', icon: <SiTypescript /> },
       { name: 'Python', icon: <SiPython /> },
-      { name: 'Go (Familiar)', icon: <SiGo /> },
       { name: 'C++', icon: <SiCplusplus /> },
     ],
   },
@@ -179,8 +180,8 @@ export const skills = [
     items: [
       { name: 'Vercel', icon: <SiVercel /> },
       { name: 'Render', icon: <FaCloud /> },
-      { name: 'Firebase', icon: <SiFirebase /> },
       { name: 'Docker', icon: <FaDocker /> },
+      { name: 'Firebase', icon: <SiFirebase /> },
     ],
   },
   {
@@ -203,6 +204,15 @@ export const skills = [
       { name: 'Agentic Dev (OpenCode)', icon: <FaRobot /> },
       { name: 'ChatGPT', icon: <FaRobot /> },
       { name: 'GitHub Copilot', icon: <FaRobot /> },
+      { name: 'LLMs (OpenRouter, Gemini)', icon: <FaRobot /> },
+    ],
+  },
+  {
+    title: 'Familiar With',
+    items: [
+      { name: 'Golang', icon: <SiGo /> },
+      { name: 'Django', icon: <SiDjango /> },
+      { name: 'Django REST Framework', icon: <SiDjango /> },
     ],
   },
   {
@@ -239,5 +249,8 @@ export const coursework = [
 export const socialLinks = {
   linkedin: { url: personalInfo.linkedin, icon: <FaLinkedin size={24} /> },
   github: { url: personalInfo.github, icon: <FaGithub size={24} /> },
+  ...(personalInfo.leetcode && {
+    leetcode: { url: personalInfo.leetcode, icon: <SiLeetcode size={24} /> },
+  }),
   email: { url: `mailto:${personalInfo.email}`, icon: <FaEnvelope size={24} /> },
 };

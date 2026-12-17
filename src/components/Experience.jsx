@@ -1,4 +1,3 @@
-import React from 'react';
 import SectionTitle from './SectionTitle';
 import { leadershipAndInvolvement } from '../data/portfolioData.jsx';
 import { FaAward, FaUsers, FaBriefcase } from 'react-icons/fa';

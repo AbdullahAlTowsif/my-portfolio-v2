@@ -1,4 +1,3 @@
-import React from 'react';
 import { personalInfo } from '../data/portfolioData.jsx';
 import { FaHeart } from 'react-icons/fa';
 

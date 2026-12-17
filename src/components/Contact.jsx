@@ -20,7 +20,7 @@ const Contact = () => {
     <section id="contact" className="py-20 bg-primary-bg">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <SectionTitle id="contact-title">Get In Touch</SectionTitle>
-        <motion.div 
+        <motion.div
           className="max-w-xl mx-auto text-center"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -29,6 +29,9 @@ const Contact = () => {
         >
           <p className="text-lg text-text-secondary mb-8 leading-relaxed">
             I'm currently open to new opportunities and collaborations. Whether you have a project in mind, a question, or just want to say hi, my inbox is always open. I'll try my best to get back to you!
+          </p>
+          <p className="text-sm text-text-secondary font-mono mb-6">
+            Based in {personalInfo.location}
           </p>
           <a
             href={`mailto:${personalInfo.email}`}
